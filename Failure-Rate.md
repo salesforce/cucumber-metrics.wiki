@@ -13,8 +13,7 @@ time_period
 
 Desk.com's framework is hard-coded to check test runs from the last week, but the gem can be configured to
 almost any amount of time. 'time_period' will take an integer and an interval type. If you don't provide one
-or if the format is off, it defaults to 1 week. Interval types are taken from MySQL's date units
-(https://dev.mysql.com/doc/refman/5.5/en/date-and-time-functions.html#function_date-add) - we only use some
+or if the format is off, it defaults to 1 week. Interval types are taken from MySQL's [date units](https://dev.mysql.com/doc/refman/5.5/en/date-and-time-functions.html#function_date-add) - we only use some
 of them, though - DAY, WEEK, MONTH, QUARTER, and YEAR.
 
 If either the default or the types don't suit you (for instance, if you want to use microseconds or year-months)
